@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "steelph0enix.hindsight",
+	"version": "0.1.0",
+	"title": "Hindsight Memory",
+	"description": "Hindsight memory backend support for Pi Roam."
+}
